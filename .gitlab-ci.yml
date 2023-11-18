@@ -42,4 +42,5 @@ deploy-job:      # This job runs in the deploy stage.
   script:
     - echo "echo "***** starting Deploy krakend *****""
     - cd /opt/devops/apigw
+    - docker compose restart
     - echo "***** Application successfully deployed.*****"
