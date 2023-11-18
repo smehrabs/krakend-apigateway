@@ -1,6 +1,5 @@
 {
   "name": "Krakend Forvest",
-  "timeout": "30s",
   "extra_config": {
     "qos/ratelimit/service": {
       "max_rate": 100,

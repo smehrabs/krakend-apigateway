@@ -44,6 +44,11 @@
         "method": "POST"
       },
       {
+        "endpoint": "/api/v1/refresh-token",
+        "backend": "/api/v1/refresh-token",
+        "method": "POST"
+      },
+      {
         "endpoint": "/api/v1/password/forget",
         "backend": "/api/v1/password/reset",
         "method": "POST"
@@ -247,6 +252,28 @@
         "endpoint": "/api/v1/financial/user/wallet",
         "backend": "/api/v1/financial/user/wallet",
         "method": "POST"
+      }
+    ],
+    "alert_app": [
+      {
+        "endpoint": "/api/v1/alert",
+        "backend": "/api/v1/alert",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/alert",
+        "backend": "/api/v1/alert",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/alert/{id}",
+        "backend": "/api/v1/alert/{id}",
+        "method": "DELETE"
+      },
+      {
+        "endpoint": "/api/v1/alert/{id}",
+        "backend": "/api/v1/alert/{id}",
+        "method": "PATCH"
       }
     ]
   },
