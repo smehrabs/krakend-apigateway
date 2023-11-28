@@ -1,0 +1,599 @@
+{
+  "client": {
+    "aidb": [
+      {
+        "endpoint": "/api/v1/indicator",
+        "backend": "/api/v1/indicator",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/symbol",
+        "backend": "/api/v1/symbol",
+        "method": "GET"
+      }
+    ],
+    "node_app": [
+      {
+        "endpoint": "/api/v1/version",
+        "backend": "/api/v1/version",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/send-register-email",
+        "backend": "/api/v1/send-register-email",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/register-email",
+        "backend": "/api/v1/register-email",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/send-register-code",
+        "backend": "/api/v1/register-email",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/register-phone",
+        "backend": "/api/v1/register-email",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/login",
+        "backend": "/api/v1/login",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/refresh-token",
+        "backend": "/api/v1/refresh-token",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/password/forget",
+        "backend": "/api/v1/password/reset",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/logout",
+        "backend": "/api/v1/logout",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/discord/{id}",
+        "backend": "/api/v1/discord/{id}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/subscribe/new/",
+        "backend": "/api/v1/subscribe/new/",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/download",
+        "backend": "/api/v1/download",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/user",
+        "backend": "/api/v1/user",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/user-dashboard",
+        "backend": "/api/v1/user-dashboard",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/comment",
+        "backend": "/api/v1/comment",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/change-avatar/{id}",
+        "backend": "/api/v1/dashboard/change-avatar/{id}",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/changeProfilInfo/{id}",
+        "backend": "/api/v1/dashboard/changeProfilInfo/{id}",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/linked-account/remove/{id}",
+        "backend": "/api/v1/dashboard/linked-account/remove/{id}",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/add-phone-code",
+        "backend": "/api/v1/dashboard/add-phone-code",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/add-phone",
+        "backend": "/api/v1/dashboard/add-phone",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/add-email-code",
+        "backend": "/api/v1/dashboard/add-email-code",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/add-email",
+        "backend": "/api/v1/dashboard/add-email",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/add-referral-id",
+        "backend": "/api/v1/dashboard/add-referral-id",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/payments",
+        "backend": "/api/v1/dashboard/payments",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/payments/{id}",
+        "backend": "/api/v1/dashboard/payments/{id}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/blog-bookmark",
+        "backend": "/api/v1/dashboard/blog-bookmark",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/blog-bookmarks",
+        "backend": "/api/v1/dashboard/blog-bookmarks",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/blog-bookmark-check/{id}",
+        "backend": "/api/v1/dashboard/blog-bookmark-check/{id}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/tickets/last-tickets",
+        "backend": "/api/v1/dashboard/tickets/last-tickets",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/tickets/new",
+        "backend": "/api/v1/dashboard/tickets/new",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/tickets",
+        "backend": "/api/v1/dashboard/tickets",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/tickets/{id}",
+        "backend": "/api/v1/dashboard/tickets/{id}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/tickets/reply/{id}",
+        "backend": "/api/v1/dashboard/tickets/reply/{id}",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/tickets/change-state/{id}",
+        "backend": "/api/v1/dashboard/tickets/change-state/{id}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/affiliate-req/new",
+        "backend": "/api/v1/dashboard/affiliate-req/new",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/feedback/new",
+        "backend": "/api/v1/dashboard/feedback/new",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/press",
+        "backend": "/api/v1/press",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/announcements/{slug}",
+        "backend": "/api/v1/announcements/{slug}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/blog",
+        "backend": "/api/v1/blog",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/blog/search",
+        "backend": "/api/v1/blog/search",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/blog/cat/{catId}",
+        "backend": "/api/v1/blog/cat/{catId}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/blog/sitemap/all",
+        "backend": "/api/v1/blog/sitemap/all",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/blog/{slug}",
+        "backend": "/api/v1/blog/{slug}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/financial/user/plans/{userId}",
+        "backend": "/api/v1/financial/user/plans/{userId}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/financial/user/plan/choose",
+        "backend": "/api/v1/financial/user/plan/choose",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/financial/user/plans/{userId}",
+        "backend": "/api/v1/financial/user/plans/{userId}",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/financial/user/plan/checkout",
+        "backend": "/api/v1/financial/user/plan/checkout",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/financial/user/wallet",
+        "backend": "/api/v1/financial/user/wallet",
+        "method": "POST"
+      }
+    ],
+    "alert_app": [
+      {
+        "endpoint": "/api/v1/alert",
+        "backend": "/api/v1/alert",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/alert",
+        "backend": "/api/v1/alert",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/alert/{id}",
+        "backend": "/api/v1/alert/{id}",
+        "method": "DELETE"
+      },
+      {
+        "endpoint": "/api/v1/alert/{id}",
+        "backend": "/api/v1/alert/{id}",
+        "method": "PATCH"
+      }
+    ]
+  },
+  "admin": [
+    {
+      "endpoint": "/api/v1/admin/auth/login",
+      "backend": "/api/v1/admin/auth/login",
+      "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/auth/logout",
+      "backend": "/api/v1/admin/auth/logout",
+      "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/auth/refresh-token",
+      "backend": "/api/v1/admin/auth/refresh-token",
+      "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/access/groups",
+      "backend": "/api/v1/admin/access/groups",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/access/groups/{id}",
+      "backend": "/api/v1/admin/access/groups/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/access/groups",
+      "backend": "/api/v1/admin/access/groups",
+      "method": "POST"
+    },
+
+    {
+      "endpoint": "/api/v1/admin/access/permissions",
+      "backend": "/api/v1/admin/access/permissions",
+      "method": "GET"
+    },
+
+    {
+      "endpoint": "/api/v1/admin/access/permissions",
+      "backend": "/api/v1/admin/access/permissions",
+      "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/access/permissions",
+      "backend": "/api/v1/admin/access/permissions",
+      "method": "DELETE"
+    },
+    {
+      "endpoint": "/api/v1/admin/admins",
+      "backend": "/api/v1/admin/admins",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/admins/{id}",
+      "backend": "/api/v1/admin/admins/{id}",
+      "method": "PATCH"
+    },
+    {
+      "endpoint": "/api/v1/admin/admins",
+      "backend": "/api/v1/admin/admins",
+      "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/admins/{id}",
+      "backend": "/api/v1/admin/admins/{id}",
+      "method": "DELETE"
+    },
+    {
+      "endpoint": "/api/v1/admin/admins/{id}",
+      "backend": "/api/v1/admin/admins/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/affiliate-reqs",
+      "backend": "/api/v1/admin/affiliate-reqs",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/affiliate-reqs/{id}",
+      "backend": "/api/v1/admin/affiliate-reqs/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/affiliate-reqs/{id}",
+      "backend": "/api/v1/admin/affiliate-reqs/{id}",
+      "method": "DELETE"
+    },
+    {
+      "endpoint": "/api/v1/admin/announcements",
+      "backend": "/api/v1/admin/announcements",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/announcements/{id}",
+      "backend": "/api/v1/admin/announcements/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/announcements/{id}",
+      "backend": "/api/v1/admin/announcements/{id}",
+      "method": "DELETE"
+    },
+    {
+      "endpoint": "/api/v1/admin/announcements",
+      "backend": "/api/v1/admin/announcements",
+      "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/announcements/{id}",
+      "backend": "/api/v1/admin/announcements/{id}",
+      "method": "PUT"
+    },
+    {
+      "endpoint": "/api/v1/admin/users",
+      "backend": "/api/v1/admin/users",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/users/{id}",
+      "backend": "/api/v1/admin/users/{id}",
+      "method": "DELETE"
+    },
+    {
+      "endpoint": "/api/v1/admin/users/{id}",
+      "backend": "/api/v1/admin/users/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/users/edit/{id}",
+      "backend": "/api/v1/admin/users/edit/{id}",
+      "method": "PUT"
+    },
+    {
+      "endpoint": "/api/v1/admin/users/edit/plan/{id}",
+      "backend": "/api/v1/admin/users/edit/plan/{id}",
+      "method": "PUT"
+    },
+    {
+      "endpoint": "/api/v1/admin/users/edit/gift-charge/{id}",
+      "backend": "/api/v1/admin/users/edit/gift-charge/{id}",
+      "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/feedback",
+      "backend": "/api/v1/admin/feedback",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/feedback/{id}",
+      "backend": "/api/v1/admin/feedback/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/subscribes",
+      "backend": "/api/v1/admin/subscribes",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/subscribes/{id}",
+      "backend": "/api/v1/admin/subscribes/{id}",
+      "method": "DELETE"
+    },
+    {
+      "endpoint": "/api/v1/admin/comments",
+      "backend": "/api/v1/admin/comments",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/comments/edit/{id}",
+      "backend": "/api/v1/admin/comments/edit/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/comments/{id}",
+      "backend": "/api/v1/admin/comments/{id}",
+      "method": "DELETE"
+    },
+    {
+      "endpoint": "/api/v1/admin/comments/approved/{id}",
+      "backend": "/api/v1/admin/comments/approved/{id}",
+      "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/comments/{id}",
+      "backend": "/api/v1/admin/comments/{id}",
+      "method": "PUT"
+    },
+    {
+      "endpoint": "/api/v1/admin/exclusive-invitation-code",
+      "backend": "/api/v1/admin/exclusive-invitation-code",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/exclusive-invitation-code/edit/{id}",
+      "backend": "/api/v1/admin/exclusive-invitation-code/edit/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/exclusive-invitation-code/new",
+      "backend": "/api/v1/admin/exclusive-invitation-code/new",
+      "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/exclusive-invitation-code/{id}",
+      "backend": "/api/v1/admin/exclusive-invitation-code/{id}",
+      "method": "PUT"
+    },
+    {
+      "endpoint": "/api/v1/admin/exclusive-invitation-code/{id}",
+      "backend": "/api/v1/admin/exclusive-invitation-code/{id}",
+      "method": "DELETE"
+    },
+    {
+      "endpoint": "/api/v1/admin/pricing/payments",
+      "backend": "/api/v1/admin/pricing/payments",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/pricing/payments/user/{id}",
+      "backend": "/api/v1/admin/pricing/payments/user/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/pricing/payments/{id}",
+      "backend": "/api/v1/admin/pricing/payments/{id}",
+      "method": "DELETE"
+    },
+    {
+      "endpoint": "/api/v1/admin/tickets",
+      "backend": "/api/v1/admin/tickets",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/tickets/{id}",
+      "backend": "/api/v1/admin/tickets/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/tickets/reply/{id}",
+      "backend": "/api/v1/admin/tickets/reply/{id}",
+      "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/tickets/change-state/{id}",
+      "backend": "/api/v1/admin/tickets/change-state/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog",
+      "backend": "/api/v1/admin/blog",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog/edit/{id}",
+      "backend": "/api/v1/admin/blog/edit/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog/new",
+      "backend": "/api/v1/admin/blog/new",
+      "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog/{id}",
+      "backend": "/api/v1/admin/blog/{id}",
+      "method": "PUT"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog/{id}",
+      "backend": "/api/v1/admin/blog/{id}",
+      "method": "DELETE"
+    },
+    {
+      "endpoint": "/api/v1/admin/plans",
+      "backend": "/api/v1/admin/plans",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog/categories",
+      "backend": "/api/v1/admin/blog/categories",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog/categories/all",
+      "backend": "/api/v1/admin/blog/categories/all",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog/categories/{id}",
+      "backend": "/api/v1/admin/blog/categories/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog/categories",
+      "backend": "/api/v1/admin/blog/categories",
+      "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog/categories/{id}",
+      "backend": "/api/v1/admin/blog/categories/{id}",
+      "method": "PUT"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog/categories/{id}",
+      "backend": "/api/v1/admin/blog/categories/{id}",
+      "method": "DELETE"
+    },
+    {
+      "endpoint": "/api/v1/admin/profile",
+      "backend": "/api/v1/admin/profile",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/upload/article",
+      "backend": "/api/v1/admin/upload/article",
+      "method": "POST"
+    }
+  ]
+}
