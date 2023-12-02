@@ -10,6 +10,7 @@ build-job:       # This job runs in the build stage, which runs first.
     - echo "***** starting pull from gitlab *****"
     - cd /opt/devops/apigw
     - git pull --all
+    - git checkout stage
     - echo "***** done pull from gitlab *****"
 
 
