@@ -672,6 +672,31 @@
       "endpoint": "/api/v1/admin/upload/article",
       "backend": "/api/v1/admin/upload/article",
       "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog/authors/{id}",
+      "backend": "/api/v1/admin/blog/authors/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog/authors",
+      "backend": "/api/v1/admin/blog/authors",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog/authors",
+      "backend": "/api/v1/admin/blog/authors",
+      "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog/authors/{id}",
+      "backend": "/api/v1/admin/blog/authors/{id}",
+      "method": "DELETE"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog/authors/{id}",
+      "backend": "/api/v1/admin/blog/authors/{id}",
+      "method": "PATCH"
     }
   ]
 }
