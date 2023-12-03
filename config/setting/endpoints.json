@@ -10,6 +10,11 @@
         "endpoint": "/api/v1/symbol",
         "backend": "/api/v1/symbol",
         "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/winrate",
+        "backend": "/api/v1/winrate",
+        "method": "GET"
       }
     ],
     "node_app": [
