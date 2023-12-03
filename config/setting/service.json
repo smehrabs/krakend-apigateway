@@ -10,7 +10,8 @@
       "allow_methods": ["GET", "POST", "DELETE", "OPTIONS", "PUT", "PATCH"],
       "allow_origins": [
         "https://admin.fortuna-trading.com",
-        "https://fortuna-trading.com"
+        "https://fortuna-trading.com",
+        "https://api.fortuna-trading.com"
       ],
       "allow_headers": [
         "Content-Type",
