@@ -697,6 +697,21 @@
       "endpoint": "/api/v1/admin/blog/authors/{id}",
       "backend": "/api/v1/admin/blog/authors/{id}",
       "method": "PATCH"
+    },
+    {
+      "endpoint": "/api/v1/admin/report/users/count",
+      "backend": "/api/v1/admin/report/users/count",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/report/users/count-by-date",
+      "backend": "/api/v1/admin/report/users/count-by-date",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/report/users/list-by-date",
+      "backend": "/api/v1/admin/report/users/list-by-date",
+      "method": "GET"
     }
   ],
   "external": [
