@@ -698,5 +698,17 @@
       "backend": "/api/v1/admin/blog/authors/{id}",
       "method": "PATCH"
     }
+  ],
+  "external": [
+    {
+      "endpoint": "/api/v1/external/payment/has-purchased-plan/{id}",
+      "backend": "/api/v1/external/payment/has-purchased-plan/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/external/user/{id}",
+      "backend": "/api/v1/external/user/{id}",
+      "method": "GET"
+    }
   ]
 }
