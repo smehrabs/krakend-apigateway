@@ -275,6 +275,79 @@
         "backend": "/api/v1/alert/{id}",
         "method": "PATCH"
       }
+    ],
+    "crm_app": [
+      {
+        "endpoint": "/api/v1/events/plan",
+        "backend": "/api/v1/events/plan",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/events/registeration",
+        "backend": "/api/v1/events/registeration",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/events",
+        "backend": "/api/v1/events",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/events/{id}",
+        "backend": "/api/v1/events/{id}",
+        "method": "DELETE"
+      },
+      {
+        "endpoint": "/api/v1/events/{id}",
+        "backend": "/api/v1/events/{id}",
+        "method": "PATCH"
+      },
+
+      {
+        "endpoint": "/api/v1/templates",
+        "backend": "/api/v1/templates",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/templates",
+        "backend": "/api/v1/templates",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/templates/{id}",
+        "backend": "/api/v1/templates/{id}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/templates/{id}",
+        "backend": "/api/v1/templates/{id}",
+        "method": "DELETE"
+      },
+      {
+        "endpoint": "/api/v1/templates/{id}",
+        "backend": "/api/v1/templates/{id}",
+        "method": "PATCH"
+      },
+      {
+        "endpoint": "/api/v1/templates/attach",
+        "backend": "/api/v1/templates/attach",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/templates/detach",
+        "backend": "/api/v1/templates/detach",
+        "method": "DELETE"
+      },
+      {
+        "endpoint": "/api/v1/jobs/registeration",
+        "backend": "/api/v1/jobs/registeration",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/jobs/plan",
+        "backend": "/api/v1/jobs/plan",
+        "method": "POST"
+      }
     ]
   },
   "admin": [
