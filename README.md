@@ -23,6 +23,7 @@ environment:
     - NODE_APP_HOST=<Node App url>
     - AI_DB_HOST=<ai db gateway url>
     - ALERT_APP_HOST=<alert service url>
+    - CRM_APP_HOST=<crm automation service url>
 ...
 ```
 
