@@ -669,8 +669,8 @@
       "method": "GET"
     },
     {
-      "endpoint": "/api/v1/admin/upload/article",
-      "backend": "/api/v1/admin/upload/article",
+      "endpoint": "/api/v1/admin/article/upload",
+      "backend": "/api/v1/admin/article/upload",
       "method": "POST"
     },
     {
