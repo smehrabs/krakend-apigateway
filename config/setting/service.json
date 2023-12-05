@@ -11,7 +11,8 @@
       "allow_origins": [
         "https://admin.fortuna-trading.com",
         "https://fortuna-trading.com",
-        "https://api.fortuna-trading.com"
+        "https://api.fortuna-trading.com",
+        "http://localhost:3000"
       ],
       "allow_headers": [
         "Content-Type",
