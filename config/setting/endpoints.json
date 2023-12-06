@@ -49,6 +49,11 @@
         "method": "POST"
       },
       {
+        "endpoint": "/api/v1/login-google",
+        "backend": "/api/v1/login-google",
+        "method": "POST"
+      },
+      {
         "endpoint": "/api/v1/refresh-token",
         "backend": "/api/v1/refresh-token",
         "method": "POST"
