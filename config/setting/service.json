@@ -12,7 +12,10 @@
         "https://admin.fortuna-trading.com",
         "https://fortuna-trading.com",
         "https://api.fortuna-trading.com",
-        "http://localhost:3000"
+        "http://localhost:3000",
+        "https://forvest.io",
+        "https://api.forvest.io",
+        "https://admin.forvest.io"
       ],
       "allow_headers": [
         "Content-Type",
