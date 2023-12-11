@@ -278,6 +278,11 @@
       {
         "endpoint": "/api/v1/alert/{id}",
         "backend": "/api/v1/alert/{id}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/alert/{id}",
+        "backend": "/api/v1/alert/{id}",
         "method": "DELETE"
       },
       {
