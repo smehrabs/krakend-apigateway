@@ -60,6 +60,11 @@
       },
       {
         "endpoint": "/api/v1/password/forget",
+        "backend": "/api/v1/password/forget",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/password/reset",
         "backend": "/api/v1/password/reset",
         "method": "POST"
       },
