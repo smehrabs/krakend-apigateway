@@ -19,6 +19,11 @@
     ],
     "node_app": [
       {
+        "endpoint": "/api/v1/stripe/active",
+	"backend" : "/api/v1/stripe/active",
+	"method": "POST"
+      },
+      {
         "endpoint": "/api/v1/version",
         "backend": "/api/v1/version",
         "method": "GET"
