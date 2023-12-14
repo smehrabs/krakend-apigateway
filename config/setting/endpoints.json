@@ -294,6 +294,11 @@
         "endpoint": "/api/v1/alert/{id}",
         "backend": "/api/v1/alert/{id}",
         "method": "PATCH"
+      },
+      {
+        "endpoint": "/api/v1/endpoint/warn",
+        "backend": "/api/v1/endpoint/warn",
+        "method": "POST"
       }
     ],
     "crm_app": [
