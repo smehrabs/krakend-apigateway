@@ -19,6 +19,16 @@
     ],
     "node_app": [
       {
+        "endpoint": "/api/v1/stripe/callback",
+        "backend": "/api/v1/stripe/callback",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/stripe",
+        "backend": "/api/v1/dashboard/stripe",
+        "method": "POST"
+      },
+      {
         "endpoint": "/api/v1/version",
         "backend": "/api/v1/version",
         "method": "GET"
