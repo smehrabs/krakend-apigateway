@@ -337,41 +337,10 @@
         "backend": "/api/v1/events/{id}",
         "method": "PATCH"
       },
-
       {
-        "endpoint": "/api/v1/templates",
-        "backend": "/api/v1/templates",
+        "endpoint": "/api/v1/jobs/plan",
+        "backend": "/api/v1/jobs/plan",
         "method": "POST"
-      },
-      {
-        "endpoint": "/api/v1/templates",
-        "backend": "/api/v1/templates",
-        "method": "GET"
-      },
-      {
-        "endpoint": "/api/v1/templates/{id}",
-        "backend": "/api/v1/templates/{id}",
-        "method": "GET"
-      },
-      {
-        "endpoint": "/api/v1/templates/{id}",
-        "backend": "/api/v1/templates/{id}",
-        "method": "DELETE"
-      },
-      {
-        "endpoint": "/api/v1/templates/{id}",
-        "backend": "/api/v1/templates/{id}",
-        "method": "PATCH"
-      },
-      {
-        "endpoint": "/api/v1/templates/attach",
-        "backend": "/api/v1/templates/attach",
-        "method": "POST"
-      },
-      {
-        "endpoint": "/api/v1/templates/detach",
-        "backend": "/api/v1/templates/detach",
-        "method": "DELETE"
       },
       {
         "endpoint": "/api/v1/jobs/registeration",
@@ -379,9 +348,64 @@
         "method": "POST"
       },
       {
-        "endpoint": "/api/v1/jobs/plan",
-        "backend": "/api/v1/jobs/plan",
+        "endpoint": "/api/v1/templates/email",
+        "backend": "/api/v1/templates/email",
         "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/templates/telegram",
+        "backend": "/api/v1/templates/telegram",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/templates/email/{id}",
+        "backend": "/api/v1/templates/email/{id}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/templates/telegram/{id}",
+        "backend": "/api/v1/templates/telegram/{id}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/templates/email/{id}",
+        "backend": "/api/v1/templates/email/{id}",
+        "method": "PATCH"
+      },
+      {
+        "endpoint": "/api/v1/templates/telegram/{id}",
+        "backend": "/api/v1/templates/telegram/{id}",
+        "method": "PATCH"
+      },
+      {
+        "endpoint": "/api/v1/templates/email/{id}",
+        "backend": "/api/v1/templates/email/{id}",
+        "method": "DELETE"
+      },
+      {
+        "endpoint": "/api/v1/templates/telegram/{id}",
+        "backend": "/api/v1/templates/telegram/{id}",
+        "method": "DELETE"
+      },
+      {
+        "endpoint": "/api/v1/templates/email/attach",
+        "backend": "/api/v1/templates/email/attach",
+        "method": "DELETE"
+      },
+      {
+        "endpoint": "/api/v1/templates/telegram/attach",
+        "backend": "/api/v1/templates/telegram/attach",
+        "method": "DELETE"
+      },
+      {
+        "endpoint": "/api/v1/templates/email/detach",
+        "backend": "/api/v1/templates/email/detach",
+        "method": "DELETE"
+      },
+      {
+        "endpoint": "/api/v1/templates/telegram/detach",
+        "backend": "/api/v1/templates/telegram/detach",
+        "method": "DELETE"
       }
     ]
   },
