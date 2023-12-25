@@ -330,6 +330,11 @@
       {
         "endpoint": "/api/v1/events/{id}",
         "backend": "/api/v1/events/{id}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/events/{id}",
+        "backend": "/api/v1/events/{id}",
         "method": "DELETE"
       },
       {
@@ -356,6 +361,16 @@
         "endpoint": "/api/v1/templates/telegram",
         "backend": "/api/v1/templates/telegram",
         "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/templates/email",
+        "backend": "/api/v1/templates/email",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/templates/telegram",
+        "backend": "/api/v1/templates/telegram",
+        "method": "GET"
       },
       {
         "endpoint": "/api/v1/templates/email/{id}",
