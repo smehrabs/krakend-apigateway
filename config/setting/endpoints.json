@@ -385,12 +385,12 @@
       {
         "endpoint": "/api/v1/templates/email/{id}",
         "backend": "/api/v1/templates/email/{id}",
-        "method": "PATCH"
+        "method": "PUT"
       },
       {
         "endpoint": "/api/v1/templates/telegram/{id}",
         "backend": "/api/v1/templates/telegram/{id}",
-        "method": "PATCH"
+        "method": "PUT"
       },
       {
         "endpoint": "/api/v1/templates/email/{id}",
@@ -405,12 +405,12 @@
       {
         "endpoint": "/api/v1/templates/email/attach",
         "backend": "/api/v1/templates/email/attach",
-        "method": "DELETE"
+        "method": "POST"
       },
       {
         "endpoint": "/api/v1/templates/telegram/attach",
         "backend": "/api/v1/templates/telegram/attach",
-        "method": "DELETE"
+        "method": "POST"
       },
       {
         "endpoint": "/api/v1/templates/email/detach",
