@@ -318,6 +318,16 @@
         "method": "POST"
       },
       {
+        "endpoint": "/api/v1/storage/download",
+        "backend": "/api/v1/storage/download",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/storage/upload",
+        "backend": "/api/v1/storage/upload",
+        "method": "POST"
+      },
+      {
         "endpoint": "/api/v1/events/registeration",
         "backend": "/api/v1/events/registeration",
         "method": "POST"
