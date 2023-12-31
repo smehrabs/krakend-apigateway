@@ -24,8 +24,13 @@
         "method": "POST"
       },
       {
-        "endpoint": "/api/v1/dashboard/stripe",
-        "backend": "/api/v1/dashboard/stripe",
+        "endpoint": "/api/v1/dashboard/stripe/buy-plan",
+        "backend": "/api/v1/dashboard/stripe/buy-plan",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/stripe/charge-wallet",
+        "backend": "/api/v1/dashboard/stripe/charge-wallet",
         "method": "POST"
       },
       {
