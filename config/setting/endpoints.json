@@ -24,8 +24,13 @@
         "method": "POST"
       },
       {
-        "endpoint": "/api/v1/dashboard/stripe",
-        "backend": "/api/v1/dashboard/stripe",
+        "endpoint": "/api/v1/dashboard/stripe/buy-plan",
+        "backend": "/api/v1/dashboard/stripe/buy-plan",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/stripe/charge-wallet",
+        "backend": "/api/v1/dashboard/stripe/charge-wallet",
         "method": "POST"
       },
       {
@@ -430,6 +435,31 @@
       {
         "endpoint": "/api/v1/templates/telegram/detach",
         "backend": "/api/v1/templates/telegram/detach",
+        "method": "DELETE"
+      },
+      {
+        "endpoint": "/api/v1/popups",
+        "backend": "/api/v1/popups",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/popups/{id}",
+        "backend": "/api/v1/popups/{id}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/popups",
+        "backend": "/api/v1/popups",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/popups/{id}",
+        "backend": "/api/v1/popups/{id}",
+        "method": "PATCH"
+      },
+      {
+        "endpoint": "/api/v1/popups/{id}",
+        "backend": "/api/v1/popups/{id}",
         "method": "DELETE"
       }
     ]
