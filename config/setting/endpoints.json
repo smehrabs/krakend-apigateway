@@ -50,12 +50,12 @@
       },
       {
         "endpoint": "/api/v1/send-register-code",
-        "backend": "/api/v1/register-email",
+        "backend": "/api/v1/send-register-code",
         "method": "POST"
       },
       {
         "endpoint": "/api/v1/register-phone",
-        "backend": "/api/v1/register-email",
+        "backend": "/api/v1/register-phone",
         "method": "POST"
       },
       {
