@@ -24,8 +24,8 @@
         "method": "POST"
       },
       {
-        "endpoint": "/api/v1/auth/register",
-        "backend": "/api/v1/auth/register",
+        "endpoint": "/api/v1/register",
+        "backend": "/api/v1/register",
         "method": "POST"
       },
       {
