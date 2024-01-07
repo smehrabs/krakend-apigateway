@@ -24,6 +24,16 @@
         "method": "POST"
       },
       {
+        "endpoint": "/api/v1/dashboard/verification/code",
+        "backend": "/api/v1/dashboard/verification/code",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/verification/verify",
+        "backend": "/api/v1/dashboard/verification/verify",
+        "method": "POST"
+      },
+      {
         "endpoint": "/api/v1/register",
         "backend": "/api/v1/register",
         "method": "POST"
