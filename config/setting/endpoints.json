@@ -318,6 +318,16 @@
         "method": "POST"
       },
       {
+        "endpoint": "/api/v1/events/forget-password",
+        "backend": "/api/v1/events/forget-password",
+        "method": "POST"
+      },      
+      {
+        "endpoint": "/api/v1/events/email-verification",
+        "backend": "/api/v1/events/email-verification",
+        "method": "POST"
+      },
+      {
         "endpoint": "/api/v1/storage/download",
         "backend": "/api/v1/storage/download",
         "method": "GET"
@@ -360,6 +370,16 @@
       {
         "endpoint": "/api/v1/jobs/registeration",
         "backend": "/api/v1/jobs/registeration",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/jobs/email-verification",
+        "backend": "/api/v1/jobs/email-verification",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/jobs/forget-password",
+        "backend": "/api/v1/jobs/forget-password",
         "method": "POST"
       },
       {
