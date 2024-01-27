@@ -318,6 +318,11 @@
         "method": "POST"
       },
       {
+        "endpoint": "/api/v1/events/general",
+        "backend": "/api/v1/events/general",
+        "method": "POST"
+      },
+      {
         "endpoint": "/api/v1/events/forget-password",
         "backend": "/api/v1/events/forget-password",
         "method": "POST"
@@ -365,6 +370,11 @@
       {
         "endpoint": "/api/v1/jobs/plan",
         "backend": "/api/v1/jobs/plan",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/jobs/general",
+        "backend": "/api/v1/jobs/general",
         "method": "POST"
       },
       {
