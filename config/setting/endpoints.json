@@ -313,6 +313,11 @@
     ],
     "crm_app": [
       {
+        "endpoint": "/api/v1/history/{id}",
+        "backend": "/api/v1/history/{id}",
+        "method": "GET"
+      },
+      {
         "endpoint": "/api/v1/events/plan",
         "backend": "/api/v1/events/plan",
         "method": "POST"
