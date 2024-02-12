@@ -313,8 +313,18 @@
     ],
     "crm_app": [
       {
+        "endpoint": "/api/v1/history/{id}",
+        "backend": "/api/v1/history/{id}",
+        "method": "GET"
+      },
+      {
         "endpoint": "/api/v1/events/plan",
         "backend": "/api/v1/events/plan",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/events/general",
+        "backend": "/api/v1/events/general",
         "method": "POST"
       },
       {
@@ -365,6 +375,11 @@
       {
         "endpoint": "/api/v1/jobs/plan",
         "backend": "/api/v1/jobs/plan",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/jobs/general",
+        "backend": "/api/v1/jobs/general",
         "method": "POST"
       },
       {
