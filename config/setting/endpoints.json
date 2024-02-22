@@ -313,8 +313,13 @@
     ],
     "crm_app": [
       {
-        "endpoint": "/api/v1/history/{id}",
-        "backend": "/api/v1/history/{id}",
+        "endpoint": "/api/v1/history",
+        "backend": "/api/v1/history",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/history/waiting",
+        "backend": "/api/v1/history/waiting",
         "method": "GET"
       },
       {
@@ -331,7 +336,7 @@
         "endpoint": "/api/v1/events/forget-password",
         "backend": "/api/v1/events/forget-password",
         "method": "POST"
-      },      
+      },
       {
         "endpoint": "/api/v1/events/email-verification",
         "backend": "/api/v1/events/email-verification",
