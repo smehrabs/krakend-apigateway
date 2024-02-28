@@ -506,6 +506,11 @@
       "method": "POST"
     },
     {
+      "endpoint": "/api/v1/history/seen/{id}",
+      "backend": "/api/v1/history/seen/{id}",
+      "method": "GET"
+    },
+    {
       "endpoint": "/api/v1/admin/auth/logout",
       "backend": "/api/v1/admin/auth/logout",
       "method": "POST"
