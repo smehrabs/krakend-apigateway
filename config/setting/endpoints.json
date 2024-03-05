@@ -873,6 +873,11 @@
       "endpoint": "/api/v1/external/user/{id}",
       "backend": "/api/v1/external/user/{id}",
       "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/external/user/ids",
+      "backend": "/api/v1/external/user/ids",
+      "method": "GET"
     }
   ]
 }
