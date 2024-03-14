@@ -511,6 +511,11 @@
       "method": "POST"
     },
     {
+      "endpoint": "/api/v1/admin/users/crm",
+      "backend": "/api/v1/admin/users/crm",
+      "method": "GET"
+    },
+    {
       "endpoint": "/api/v1/admin/auth/logout",
       "backend": "/api/v1/admin/auth/logout",
       "method": "POST"
