@@ -323,11 +323,6 @@
         "method": "GET"
       },
       {
-        "endpoint": "/api/v1/history/waiting",
-        "backend": "/api/v1/history/waiting",
-        "method": "GET"
-      },
-      {
         "endpoint": "/api/v1/events/plan",
         "backend": "/api/v1/events/plan",
         "method": "POST"
