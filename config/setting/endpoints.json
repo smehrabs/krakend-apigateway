@@ -15,6 +15,11 @@
         "endpoint": "/api/v1/winrate",
         "backend": "/api/v1/winrate",
         "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/asset-management",
+        "backend": "/api/v1/asset-management",
+        "method": "GET"
       }
     ],
     "node_app": [
