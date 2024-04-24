@@ -15,6 +15,11 @@
         "endpoint": "/api/v1/winrate",
         "backend": "/api/v1/winrate",
         "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/asset-management",
+        "backend": "/api/v1/asset-management",
+        "method": "GET"
       }
     ],
     "node_app": [
@@ -320,11 +325,6 @@
       {
         "endpoint": "/api/v1/history/seen/{id}",
         "backend": "/api/v1/history/seen/{id}",
-        "method": "GET"
-      },
-      {
-        "endpoint": "/api/v1/history/waiting",
-        "backend": "/api/v1/history/waiting",
         "method": "GET"
       },
       {
