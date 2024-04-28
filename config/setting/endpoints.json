@@ -229,8 +229,8 @@
         "method": "GET"
       },
       {
-        "endpoint": "/api/v1/announcements/{slug}",
-        "backend": "/api/v1/announcements/{slug}",
+        "endpoint": "/api/v1/press/announcements/{slug}",
+        "backend": "/api/v1/press/announcements/{slug}",
         "method": "GET"
       },
       {
