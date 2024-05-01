@@ -229,8 +229,8 @@
         "method": "GET"
       },
       {
-        "endpoint": "/api/v1/announcements/{slug}",
-        "backend": "/api/v1/announcements/{slug}",
+        "endpoint": "/api/v1/press/announcements/{slug}",
+        "backend": "/api/v1/press/announcements/{slug}",
         "method": "GET"
       },
       {
@@ -239,13 +239,8 @@
         "method": "GET"
       },
       {
-        "endpoint": "/api/v1/blog/search",
-        "backend": "/api/v1/blog/search",
-        "method": "GET"
-      },
-      {
-        "endpoint": "/api/v1/blog/cat/{catId}",
-        "backend": "/api/v1/blog/cat/{catId}",
+        "endpoint": "/api/v1/blog/category",
+        "backend": "/api/v1/blog/category",
         "method": "GET"
       },
       {
@@ -540,13 +535,11 @@
       "backend": "/api/v1/admin/access/groups",
       "method": "POST"
     },
-
     {
       "endpoint": "/api/v1/admin/access/permissions",
       "backend": "/api/v1/admin/access/permissions",
       "method": "GET"
     },
-
     {
       "endpoint": "/api/v1/admin/access/permissions",
       "backend": "/api/v1/admin/access/permissions",
