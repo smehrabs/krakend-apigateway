@@ -338,6 +338,11 @@
         "method": "POST"
       },
       {
+        "endpoint": "/api/v1/events/portfolio-schedule",
+        "backend": "/api/v1/events/portfolio-schedule",
+        "method": "POST"
+      },
+      {
         "endpoint": "/api/v1/events/email-verification",
         "backend": "/api/v1/events/email-verification",
         "method": "POST"
