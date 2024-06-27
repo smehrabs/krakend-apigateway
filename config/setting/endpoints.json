@@ -408,6 +408,11 @@
         "method": "POST"
       },
       {
+        "endpoint": "/api/v1/jobs/portfolio-schedule",
+        "backend": "/api/v1/jobs/portfolio-schedule",
+        "method": "POST"
+      },
+      {
         "endpoint": "/api/v1/templates/email",
         "backend": "/api/v1/templates/email",
         "method": "POST"
