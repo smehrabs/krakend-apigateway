@@ -338,6 +338,11 @@
         "method": "POST"
       },
       {
+        "endpoint": "/api/v1/events/portfolio-schedule",
+        "backend": "/api/v1/events/portfolio-schedule",
+        "method": "POST"
+      },
+      {
         "endpoint": "/api/v1/events/email-verification",
         "backend": "/api/v1/events/email-verification",
         "method": "POST"
@@ -400,6 +405,11 @@
       {
         "endpoint": "/api/v1/jobs/forget-password",
         "backend": "/api/v1/jobs/forget-password",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/jobs/portfolio-schedule",
+        "backend": "/api/v1/jobs/portfolio-schedule",
         "method": "POST"
       },
       {
