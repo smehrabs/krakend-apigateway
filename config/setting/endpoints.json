@@ -119,6 +119,11 @@
         "method": "POST"
       },
       {
+        "endpoint": "/api/v1/dashboard/portfolio-schedule/new",
+        "backend": "/api/v1/dashboard/portfolio-schedule/new",
+        "method": "POST"
+      },
+      {
         "endpoint": "/api/v1/dashboard/change-avatar/{id}",
         "backend": "/api/v1/dashboard/change-avatar/{id}",
         "method": "POST"
