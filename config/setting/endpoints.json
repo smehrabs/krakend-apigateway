@@ -119,6 +119,11 @@
         "method": "POST"
       },
       {
+        "endpoint": "/api/v1/dashboard/portfolio-schedule",
+        "backend": "/api/v1/dashboard/portfolio-schedule",
+        "method": "GET"
+      },
+      {
         "endpoint": "/api/v1/dashboard/portfolio-schedule/new",
         "backend": "/api/v1/dashboard/portfolio-schedule/new",
         "method": "POST"
