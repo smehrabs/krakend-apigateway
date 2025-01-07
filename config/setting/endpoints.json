@@ -519,6 +519,52 @@
       }
     ]
   },
+  "python" : {
+    "asm" : [
+      {
+        "endpoint": "api/python/asm/asset_management_defaults",
+        "backend": "/asset_management_defaults",
+        "method": "GET"
+      },
+      {
+        "endpoint": "api/python/asm/solve_asset_management",
+        "backend": "/solve_asset_management",
+        "method": "POST"
+      },
+      {
+        "endpoint": "api/python/asm/backtest",
+        "backend": "/backtest",
+        "method": "POST"
+      }
+    ],
+    "aidb" : [
+      {
+        "endpoint": "api/python/asm/scc_info",
+        "backend": "/scc_info",
+        "method": "GET"
+      },
+      {
+        "endpoint": "api/python/asm/scc",
+        "backend": "/scc",
+        "method": "GET"
+      },
+      {
+        "endpoint": "api/python/asm/scc",
+        "backend": "/scc",
+        "method": "POST"
+      },
+      {
+        "endpoint": "api/python/asm/asset_management",
+        "backend": "/asset_management",
+        "method": "GET"
+      },
+      {
+        "endpoint": "api/python/asm/asset_management",
+        "backend": "/asset_management",
+        "method": "POST"
+      }
+    ]
+  },
   "admin": [
     {
       "endpoint": "/api/v1/admin/auth/login",
