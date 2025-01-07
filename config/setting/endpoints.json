@@ -539,27 +539,27 @@
     ],
     "aidb" : [
       {
-        "endpoint": "/api/python/asm/scc_info",
+        "endpoint": "/api/python/aidb/scc_info",
         "backend": "/scc_info",
         "method": "GET"
       },
       {
-        "endpoint": "/api/python/asm/scc",
+        "endpoint": "/api/python/aidb/scc",
         "backend": "/scc",
         "method": "GET"
       },
       {
-        "endpoint": "/api/python/asm/scc",
+        "endpoint": "/api/python/aidb/scc",
         "backend": "/scc",
         "method": "POST"
       },
       {
-        "endpoint": "/api/python/asm/asset_management",
+        "endpoint": "/api/python/aidb/asset_management",
         "backend": "/asset_management",
         "method": "GET"
       },
       {
-        "endpoint": "/api/python/asm/asset_management",
+        "endpoint": "/api/python/aidb/asset_management",
         "backend": "/asset_management",
         "method": "POST"
       }
