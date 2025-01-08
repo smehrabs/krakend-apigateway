@@ -522,45 +522,57 @@
   "python" : {
     "asm" : [
       {
-        "endpoint": "/api/python/asm/asset_management_defaults",
+        "endpoint": "/api/v1/python/asm/asset_management_defaults",
         "backend": "/asset_management_defaults",
         "method": "GET"
       },
       {
-        "endpoint": "/api/python/asm/solve_asset_management",
+        "endpoint": "/api/v1/python/asm/solve_asset_management",
         "backend": "/solve_asset_management",
         "method": "POST"
       },
       {
-        "endpoint": "/api/python/asm/backtest",
+        "endpoint": "/api/v1/python/asm/backtest",
         "backend": "/backtest",
         "method": "POST"
       }
     ],
     "aidb" : [
       {
-        "endpoint": "/api/python/aidb/scc_info",
+        "endpoint": "/api/v1/python/aidb/scc_info",
         "backend": "/scc_info",
         "method": "GET"
       },
       {
-        "endpoint": "/api/python/aidb/scc",
+        "endpoint": "/api/v1/python/aidb/scc",
         "backend": "/scc",
         "method": "GET"
       },
       {
-        "endpoint": "/api/python/aidb/scc",
+        "endpoint": "/api/v1/python/aidb/scc",
         "backend": "/scc",
         "method": "POST"
       },
       {
-        "endpoint": "/api/python/aidb/asset_management",
+        "endpoint": "/api/v1/python/aidb/asset_management",
         "backend": "/asset_management",
         "method": "GET"
       },
       {
-        "endpoint": "/api/python/aidb/asset_management",
+        "endpoint": "/api/v1/python/aidb/asset_management",
         "backend": "/asset_management",
+        "method": "POST"
+      }
+    ],
+    "kline" :[
+      {
+        "endpoint": "/api/v1/python/kline/{symbol}",
+        "backend": "/kline/{symbol}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/python/kline",
+        "backend": "/kline",
         "method": "POST"
       }
     ]
