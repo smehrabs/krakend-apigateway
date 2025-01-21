@@ -24,6 +24,16 @@
     ],
     "node_app": [
       {
+        "endpoint": "/api/v1/dashboard/vip/backtest",
+        "backend": "/api/v1/dashboard/vip/backtest",
+        "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/dashboard/vip/kline/{symbol}",
+        "backend": "/api/v1/dashboard/vip/kline/{symbol}",
+        "method": "GET"
+      },
+      {
         "endpoint": "/api/v1/stripe/callback",
         "backend": "/api/v1/stripe/callback",
         "method": "POST"
