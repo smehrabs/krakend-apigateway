@@ -24,6 +24,11 @@
     ],
     "node_app": [
       {
+        "endpoint": "/api/v1/dashboard/vip/fundamental-portfolio-management",
+        "backend": "/api/v1/dashboard/vip/fundamental-portfolio-management",
+        "method": "GET"
+      },
+      {
         "endpoint": "/api/v1/dashboard/vip/backtest",
         "backend": "/api/v1/dashboard/vip/backtest",
         "method": "POST"
