@@ -530,6 +530,13 @@
     ]
   },
   "python" : {
+    "fundamental": [
+      {
+        "endpoint": "/api/v1/dashboard/vip/AHP/get_last",
+        "backend": "/AHP/get_last",
+        "method": "GET"
+      }
+    ],
     "asm" : [
       {
         "endpoint": "/api/v1/python/asm/asset_management_defaults",
