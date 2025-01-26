@@ -25,6 +25,27 @@
         ]}
       {{ end }},
 
+    {{/* ----------------< fundamental python >---------------- */}}
+      {{ range $indx, $endpoint := .endpoints.python.fundamental }}
+        {{ if $indx }},{{ end }}
+        {
+          "endpoint": "{{ $endpoint.endpoint }}",
+          "method": "{{ $endpoint.method }}",
+          "input_query_strings": ["*"],
+          "input_headers": ["*"],
+          "output_encoding": "no-op",
+          "timeout":"60s",
+          "backend": [
+            {
+                "url_pattern": "{{ $endpoint.backend }}",
+                "method": "{{ $endpoint.method }}",
+                "extra_config": {{ include "backends_extra_config.json" }},
+                "output_encoding": "no-op",
+                "host": [ "{{ env "FUNDAMENTAL_PYTHON_HOST" }}" ]
+            }
+        ]}
+      {{ end }},
+
     {{/* ----------------< asm python >---------------- */}}
       {{ range $indx, $endpoint := .endpoints.python.asm }}
         {{ if $indx }},{{ end }}
