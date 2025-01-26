@@ -532,7 +532,7 @@
   "python" : {
     "fundamental": [
       {
-        "endpoint": "/api/v1/dashboard/vip/AHP/get_last",
+        "endpoint": "/api/v1/dashboard/vip/AHP/get-last",
         "backend": "/AHP/get_last",
         "method": "GET"
       }
