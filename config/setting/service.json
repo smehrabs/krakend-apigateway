@@ -25,8 +25,7 @@
         "Access-Control-Allow-Headers",
         "Access-Control-Allow-Credentials",
         "Access",
-        "Accept-Language",
-        "Cookie"
+        "Accept-Language"
       ],
       "allow_credentials": true
     },
