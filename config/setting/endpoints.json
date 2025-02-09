@@ -24,6 +24,11 @@
     ],
     "node_app": [
       {
+        "endpoint": "/api/v1/dashboard/vip/portfolio-performance",
+        "backend": "/api/v1/dashboard/vip/portfolio-performance",
+        "method": "GET"
+      },
+      {
         "endpoint": "/api/v1/dashboard/vip/fundamental-portfolio-management",
         "backend": "/api/v1/dashboard/vip/fundamental-portfolio-management",
         "method": "GET"
@@ -536,6 +541,11 @@
   },
   "python" : {
     "fundamental": [
+      {
+        "endpoint": "/api/v1/dashboard/vip/portfolio-performance",
+        "backend": "/portfolio_management/portfolio_performance",
+        "method": "GET"
+      },
       {
         "endpoint": "/api/v1/dashboard/vip/AHP/get-last",
         "backend": "/AHP/get_last",
