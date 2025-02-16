@@ -41,5 +41,6 @@ krakend check --config <config-path>
 
 > NOTE: If you use [flexible config][Flexible-Config] approach, you must give the path of `FC_OUT` that you've set in the environment variables.
 
+
 [Docs]: https://www.krakend.io/docs
 [Flexible-Config]: https://www.krakend.io/docs/configuration/flexible-config/
