@@ -307,6 +307,16 @@
         "endpoint": "/api/v1/financial/user/wallet",
         "backend": "/api/v1/financial/user/wallet",
         "method": "POST"
+      },
+      {
+        "endpoint": "/api/v1/blog/author/{id}",
+        "backend": "/api/v1/blog/author/{id}",
+        "method": "GET"
+      },
+      {
+        "endpoint": "/api/v1/blog/cat-info/{slug}",
+        "backend": "/api/v1/blog/cat-info/{slug}",
+        "method": "GET"
       }
     ],
     "alert_app": [
