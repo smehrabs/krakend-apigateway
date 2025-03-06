@@ -974,6 +974,61 @@
       "endpoint": "/api/v1/admin/report/users/list-by-date",
       "backend": "/api/v1/admin/report/users/list-by-date",
       "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog-deep-search",
+      "backend": "/api/v1/admin/blog-deep-search",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog-deep-search/edit/{id}",
+      "backend": "/api/v1/admin/blog-deep-search/edit/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog-deep-search/new",
+      "backend": "/api/v1/admin/blog-deep-search/new",
+      "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog-deep-search/{id}",
+      "backend": "/api/v1/admin/blog-deep-search/{id}",
+      "method": "PUT"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog-deep-search/{id}",
+      "backend": "/api/v1/admin/blog-deep-search/{id}",
+      "method": "DELETE"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog-deep-search/categories",
+      "backend": "/api/v1/admin/blog-deep-search/categories",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog-deep-search/categories/all",
+      "backend": "/api/v1/admin/blog-deep-search/categories/all",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog-deep-search/categories/{id}",
+      "backend": "/api/v1/admin/blog-deep-search/categories/{id}",
+      "method": "GET"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog-deep-search/categories",
+      "backend": "/api/v1/admin/blog-deep-search/categories",
+      "method": "POST"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog-deep-search/categories/{id}",
+      "backend": "/api/v1/admin/blog-deep-search/categories/{id}",
+      "method": "PUT"
+    },
+    {
+      "endpoint": "/api/v1/admin/blog-deep-search/categories/{id}",
+      "backend": "/api/v1/admin/blog-deep-search/categories/{id}",
+      "method": "DELETE"
     }
   ],
   "external": [
