@@ -32,11 +32,6 @@
     "router": {
       "auto_options": true,
       "hide_version_header": true
-    },
-    "plugin/http-server": {
-      "headers": {
-        "X-Robots-Tag": "noindex, nofollow"
-      }
     }
   }
 }
