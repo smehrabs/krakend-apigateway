@@ -27,10 +27,7 @@
         "Access",
         "Accept-Language"
       ],
-      "allow_credentials": true,
-      "headers": {
-        "X-Robots-Tag": "noindex, nofollow"
-      }
+      "allow_credentials": true
     },
     "router": {
       "auto_options": true,
