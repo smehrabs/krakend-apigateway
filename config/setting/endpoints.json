@@ -89,6 +89,11 @@
         "method": "POST"
       },
       {
+        "endpoint": "/api/v1/login-google-one-tap",
+        "backend": "/api/v1/login-google-one-tap",
+        "method": "POST"
+      },
+      {
         "endpoint": "/api/v1/refresh-token",
         "backend": "/api/v1/refresh-token",
         "method": "POST"
