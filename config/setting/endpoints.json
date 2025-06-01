@@ -558,12 +558,12 @@
     "fundamental": [
       {
         "endpoint": "/api/v1/portfolio_management/trust_score",
-        "backend": "/portfolio_management/trust_score",
+        "backend": "/AHP/trust_score",
         "method": "GET"
       },
       {
         "endpoint": "/api/v1/dashboard/vip/portfolio_management/portfolio-performance",
-        "backend": "/portfolio_management/portfolio_performance",
+        "backend": "/portfolio/performance",
         "method": "GET"
       },
       {
