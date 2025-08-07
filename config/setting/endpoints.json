@@ -568,7 +568,7 @@
       },
       {
         "endpoint": "/api/v1/dashboard/vip/AHP/get-last",
-        "backend": "/AHP/get_last",
+        "backend": "/portfolio/get_last_portfolio_signal",
         "method": "GET"
       }
     ],
